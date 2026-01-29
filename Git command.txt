@@ -1,0 +1,14 @@
+cmd= command prompt
+
+cd= change directory
+
+cd..= get back in the previous step
+
+project folder = Local repository[.git hidden project folder location] : commit
+Local repository = remote repository :: Push
+
+1) git init --> create a local repository[.git]
+2) git add* --> staging area [your code is ready to be commited]
+3) git commit-m "first commit"
+4) git remote add origin
+5) git push origin master "https://github.com/phutaneshraddha2001/Python-project"
